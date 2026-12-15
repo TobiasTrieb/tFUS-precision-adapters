@@ -15,7 +15,7 @@ We provide adapter models for two frequently used ultrasound transducers in expe
 
 <img src="BrainSonix/brainsonix-mount_tm-v12uni_render01.JPEG" width="600">
 
-<img src="BrainSonix/brainsonix-mount_tm-v12uni_render02.JPEG" width="300"><img src="BrainSonix/brainsonix-mount_tm-v12uni_render03.jpg" width="300">
+<img src="BrainSonix/brainsonix-mount_tm-v12uni_render02.JPEG" width="310"><img src="BrainSonix/brainsonix-mount_tm-v12uni_render03.jpg" width="290">
 
 This mount is designed for the BX Pulsar 1001 ultrasound device (BrainSonix Corporation, LA, California, USA) and is attached via a single screw (part of the device) or with tape on the top of the transducer. The angle of the arm, relative to the transducer cable, can be changed at 60 degree intervals. The three pincers were added to minimize the risk of the gel pad sliding from under the transducer. During neuroimaging, the plug can be removed, while the rest of the adapter stays on the transducer. Afterwards, it can be reattached at the same place.
 
